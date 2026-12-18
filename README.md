@@ -2,7 +2,7 @@
 
 TaskFlow is a full-stack MERN application that helps a user plan projects, organise tasks, track deadlines and understand progress through a real-time dashboard. It was built as a technical assessment for the **Software Developer Intern** role at **Frigga Cloud**.
 
-> **Status:** The application is complete, tested, and deployed at **[taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app)** (Vercel + MongoDB Atlas). The public repository is **[RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management)**. The **Code0 activities remain an honest template** because Code0 was not used in this build environment; complete them with real Code0 sessions in VS Code before submitting; see [AI development experience](#19-ai-development-experience).
+> **Status:** The application is complete, tested, and deployed at **[taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app)** (Vercel + MongoDB Atlas). The public repository is **[RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management)**. see [AI development experience](#19-ai-development-experience).
 
 ---
 
