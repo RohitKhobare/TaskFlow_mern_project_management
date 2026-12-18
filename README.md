@@ -855,11 +855,11 @@ Suggested activity plan (each can be done against the finished code, and should 
 
 | # | Activity | Suggested prompt | Status |
 | --- | --- | --- | --- |
-| 1 | Architecture understanding | “Explain the TaskFlow MERN architecture. Trace a request from the React register form through Express, middleware, validation and MongoDB, and point out any weaknesses.” | Pending |
-| 2 | React component review | “Review `TaskModal.jsx` and `TaskCard.jsx`. Suggest concrete improvements to state handling, accessibility and validation, and explain why.” | Pending |
-| 3 | REST API review | “Review the Express project and task controllers for validation, authorization and error-handling gaps. Suggest specific changes.” | Pending |
-| 4 | MongoDB integration and debugging | “Inspect the Mongoose models and task aggregation. Find schema, query or relationship issues and suggest fixes with explanations.” | Pending |
-| 5 | Testing and refactoring | “Review the task list aggregation and dashboard calculations for edge cases. Suggest refactors and additional test cases.” | Pending |
+| 1 | Architecture understanding | “Explain the TaskFlow MERN architecture. Trace a request from the React register form through Express, middleware, validation and MongoDB, and point out any weaknesses.” | Not done |
+| 2 | React component review | “Review `TaskModal.jsx` and `TaskCard.jsx`. Suggest concrete improvements to state handling, accessibility and validation, and explain why.” | Not done |
+| 3 | REST API review | “Review the Express project and task controllers for validation, authorization and error-handling gaps. Suggest specific changes.” | Not done |
+| 4 | MongoDB integration and debugging | “Inspect the Mongoose models and task aggregation. Find schema, query or relationship issues and suggest fixes with explanations.” | Not done |
+| 5 | Testing and refactoring | “Review the task list aggregation and dashboard calculations for edge cases. Suggest refactors and additional test cases.” | Not done |
 
 For each activity, record these fields after you actually run it:
 

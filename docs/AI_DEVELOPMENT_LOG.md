@@ -67,7 +67,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 
 ## 3. Code0 activity log (to complete)
 
-> **Status: PENDING — none of these activities have been performed with Code0 yet.**  
+> **Status: NOT COMPLETED — none of these activities have been performed with Code0 yet.**  
 > The prompts below are suggestions. Use them as a starting point, or write your own. Replace every `[TODO]` with real evidence.
 
 ### Activity 1 — Application architecture and request tracing
@@ -80,7 +80,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - **What I independently checked:** `[TODO: files read, commands run, tests run, browser checks]`
 - **What I changed or kept, and why:** `[TODO: list edits, or explain why no code change was needed]`
 - **Final outcome and evidence:** `[TODO: test output, commit hash, screenshot or note]`
-- **Status:** Pending
+- **Status:** Not done
 
 ### Activity 2 — React component review
 
@@ -92,7 +92,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - **What I independently checked:** `[TODO: lint, build, browser test of create/edit task, keyboard/Escape checks]`
 - **What I changed or kept, and why:** `[TODO]`
 - **Final outcome and evidence:** `[TODO]`
-- **Status:** Pending
+- **Status:** Not done
 
 ### Activity 3 — Backend API and authorization review
 
@@ -104,7 +104,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - **What I independently checked:** `[TODO: relevant Vitest tests, Postman or cURL checks, ownership checks with a second account]`
 - **What I changed or kept, and why:** `[TODO]`
 - **Final outcome and evidence:** `[TODO]`
-- **Status:** Pending
+- **Status:** Not done
 
 ### Activity 4 — MongoDB integration and debugging
 
@@ -116,7 +116,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - **What I independently checked:** `[TODO: model files, test output, database queries, deletion behaviour]`
 - **What I changed or kept, and why:** `[TODO]`
 - **Final outcome and evidence:** `[TODO]`
-- **Status:** Pending
+- **Status:** Not done
 
 ### Activity 5 — Testing and refactoring
 
@@ -128,7 +128,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - **What I independently checked:** `[TODO: run npm test before and after, inspect failures, confirm no behaviour change]`
 - **What I changed or kept, and why:** `[TODO]`
 - **Final outcome and evidence:** `[TODO: test counts before/after, commit hash]`
-- **Status:** Pending
+- **Status:** Not done
 
 ## 4. Candidate verification checklist
 
