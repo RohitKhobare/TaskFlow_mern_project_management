@@ -63,7 +63,7 @@ After the candidate approved a Vercel login and supplied an Atlas connection str
 - First connection attempt failed with Atlas SSL alert 80 because the free cluster's Network Access list blocked the client. After `0.0.0.0/0` was added, the database accepted the connection.
 - Normalized the connection string to use the `taskflow` database and deployed the production build.
 - Verified `https://taskflow-mern-project-management.vercel.app`: health `200`, 20/20 live API checks, and a browser login/project creation/persistence check. Test data was removed afterwards.
-- The candidate still owns the Vercel and Atlas accounts and must complete the pending Code0 section in VS Code.
+- The candidate still owns the Vercel and Atlas accounts and must complete the Code0 section in VS Code.
 
 ## 3. Code0 activity log (to complete)
 

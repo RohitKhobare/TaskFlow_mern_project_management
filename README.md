@@ -891,7 +891,7 @@ A structured five-activity log is ready in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_
 | Public GitHub repository | **Done** — [RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management) |
 | Professional README and docs | Done |
 | Application screenshots | Done — in `screenshots/` |
-| Code0 usage documentation (3–5 activities) | **Pending** — template ready; must be completed with real Code0 use |
+| Code0 usage documentation (3–5 activities) | **Not done** — template ready; complete with real Code0 sessions before submission |
 | Deployment / demo link | **Done** — [taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app) |
 | Independent understanding of every component | **Candidate action** — review the code and the technical notes below |
 
