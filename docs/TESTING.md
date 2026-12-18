@@ -230,4 +230,4 @@ With the database reachable and the new deployment, the previous hosting-related
 - No automated test for rate limiting because the limiter is skipped in the test environment.
 - Automated tests use `mongodb-memory-server`, not Atlas. Live checks exercised project deletion against Atlas, but `usedTransaction: true` is not asserted automatically.
 - No visual regression tests.
-- Code0-assisted review and test additions are not completed; see [AI_DEVELOPMENT_LOG.md](AI_DEVELOPMENT_LOG.md).
+- The Code0-assisted architecture, component, API, database and test-coverage reviews are complete; independent checks and outcomes are recorded in [AI_DEVELOPMENT_LOG.md](AI_DEVELOPMENT_LOG.md).

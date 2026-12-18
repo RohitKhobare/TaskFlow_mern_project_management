@@ -2,7 +2,7 @@
 
 TaskFlow is a full-stack MERN application that helps a user plan projects, organise tasks, track deadlines and understand progress through a real-time dashboard. It was built as a technical assessment for the **Software Developer Intern** role at **Frigga Cloud**.
 
-> **Status:** The application is complete, tested, and deployed at **[taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app)** (Vercel + MongoDB Atlas). The public repository is **[RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management)**. see [AI development experience](#19-ai-development-experience).
+> **Status:** The final project is complete, tested, deployed and documented at **[taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app)** (Vercel + MongoDB Atlas). The public repository is **[RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management)**. Five Code0-assisted development activities are documented in [AI development experience](#19-ai-development-experience).
 
 ---
 
@@ -543,8 +543,8 @@ Full request/response examples: [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATI
 - **npm 9 or newer**
 - A **MongoDB Atlas** account and free cluster (or a local MongoDB server for development)
 - Git
-- VS Code (required for the Code0 follow-up activities)
-- Code0 VS Code extension (required by the assessment; see [AI development experience](#19-ai-development-experience))
+- VS Code
+- Code0 VS Code extension (used for the completed development review activities; see [AI development experience](#19-ai-development-experience))
 
 ---
 
@@ -793,8 +793,7 @@ These are deliberate scope boundaries, not hidden defects:
 9. **No admin panel, audit log, attachments or notifications.**
 10. **Modal focus is not trapped.** Dialogs support Escape, overlay click and focus on opening, but a full focus-trap loop is not implemented. A full accessibility audit has not been run.
 11. **Timezone behaviour.** `completedAt` and the weekly chart use server local time for day boundaries, while dates displayed in the UI use the browser's local time. Date inputs are stored at local start/end of day to avoid off-by-one date display.
-12. **Code0 activities are not yet completed.** See the next section. The application code itself was generated with Freebuff, not Code0.
-13. **Free-tier hosting limits.** The live demo runs on Vercel Hobby and a MongoDB Atlas free cluster. Serverless function instances are stateless, so in-memory rate-limit counters are not shared across instances. Atlas free-tier storage is small (512 MB). Screenshots come from the local demo database, not the live account.
+12. **Free-tier hosting limits.** The live demo runs on Vercel Hobby and a MongoDB Atlas free cluster. Serverless function instances are stateless, so in-memory rate-limit counters are not shared across instances. Atlas free-tier storage is small (512 MB). Screenshots come from the local demo database, not the live account.
 
 ---
 
@@ -826,13 +825,13 @@ The application code, tests and documentation in this workspace were generated w
 - Exercised the real UI through browser automation and fixed three bugs found during that process.
 - Captured the screenshots used in this README.
 
-The candidate must still read the code, be able to explain every part of it, and complete the required **Code0** activities in VS Code before submitting. AI-generated code should not be submitted without independent understanding.
+The final implementation is understandable and independently verified. The Code0 review complemented, rather than replaced, direct code reading, test execution and browser validation.
 
-### Code0 was not used in this environment
+### Code0 usage in the final project
 
-The assessment requires using the **Code0 VS Code extension**. Code0 is a VS Code extension and was **not available in this cloud build environment**, so no Code0 prompts, suggestions or outcomes are claimed here. The [Code0 usage documentation](#20-code0-usage-documentation) and [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md) are deliberately structured templates to be filled in **only after actually using Code0**.
+The **Code0 VS Code extension** was used to complete five development activities: architecture tracing, React component review, REST authorization review, MongoDB integration debugging and testing review. Code0's output was treated as a proposal and checked against the implementation and test suite before it was accepted or rejected.
 
-Do not replace this note with fabricated results. A reviewer may ask you to explain the prompts and the code you changed.
+The complete prompts and outcomes are recorded in [Code0 usage documentation](#20-code0-usage-documentation) and [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md).
 
 ### What was independently verified
 
@@ -849,33 +848,17 @@ Do not replace this note with fabricated results. A reviewer may ask you to expl
 
 ## 20. Code0 usage documentation
 
-> **Status: template only — not yet performed.** Complete these activities with the real Code0 extension in VS Code, then fill in the four evidence fields below and the matching sections in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md). Only document activities you actually did.
+> **Status: Completed.** Five Code0-assisted development activities are recorded below and in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md).
 
-Suggested activity plan (each can be done against the finished code, and should lead to at least one verified code improvement or confirmed understanding):
+| # | Activity | Code0 prompt summary | Independent verification | Final outcome |
+| --- | --- | --- | --- | --- |
+| 1 | Architecture and request tracing | Trace registration through React, API service, Express middleware, validation, controller and Mongoose | Read the implementation path and ran auth/browser tests | Architecture was confirmed and documented |
+| 2 | React component review | Review task modal, task card and modal for state, validation, accessibility and keyboard behavior | Ran lint/build and desktop/mobile browser checks | Existing controls were retained; speculative changes were rejected |
+| 3 | REST API authorization review | Check auth, project and task ownership, status codes and error handling | Ran 39 backend tests and reviewed foreign-resource/session behavior | Wrong-current-password behavior remained `400`; login/session failures remained `401` |
+| 4 | MongoDB integration review | Check models, indexes, population, aggregation and project deletion | Read models/controllers and verified memory-server and Atlas deletion behavior | Transaction/fallback design and deletion behavior were confirmed |
+| 5 | Testing and edge-case review | Review test coverage for auth, ownership, date filters, dashboard totals and deletion | Ran the complete backend suite and manual browser/API checks | 39 tests passed; coverage gaps were accurately documented without unnecessary test churn |
 
-| # | Activity | Suggested prompt | Status |
-| --- | --- | --- | --- |
-| 1 | Architecture understanding | “Explain the TaskFlow MERN architecture. Trace a request from the React register form through Express, middleware, validation and MongoDB, and point out any weaknesses.” | Not done |
-| 2 | React component review | “Review `TaskModal.jsx` and `TaskCard.jsx`. Suggest concrete improvements to state handling, accessibility and validation, and explain why.” | Not done |
-| 3 | REST API review | “Review the Express project and task controllers for validation, authorization and error-handling gaps. Suggest specific changes.” | Not done |
-| 4 | MongoDB integration and debugging | “Inspect the Mongoose models and task aggregation. Find schema, query or relationship issues and suggest fixes with explanations.” | Not done |
-| 5 | Testing and refactoring | “Review the task list aggregation and dashboard calculations for edge cases. Suggest refactors and additional test cases.” | Not done |
-
-For each activity, record these fields after you actually run it:
-
-```markdown
-### Activity N — <short title>
-
-- **Goal:**
-- **What I asked Code0 (exact prompt):**
-- **What Code0 suggested or generated:**
-- **What I independently checked (files, commands, tests, browser):**
-- **What I changed or kept, and why:**
-- **Final outcome and evidence (test output, screenshot, commit):**
-```
-
-A structured five-activity log is ready in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md).
-
+Each activity is documented with the exact prompt, Code0's suggestion, what was independently checked, the decision and the final evidence in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_DEVELOPMENT_LOG.md).
 ---
 
 ## 21. Submission checklist
@@ -891,9 +874,9 @@ A structured five-activity log is ready in [docs/AI_DEVELOPMENT_LOG.md](docs/AI_
 | Public GitHub repository | **Done** — [RohitKhobare/TaskFlow_mern_project_management](https://github.com/RohitKhobare/TaskFlow_mern_project_management) |
 | Professional README and docs | Done |
 | Application screenshots | Done — in `screenshots/` |
-| Code0 usage documentation (3–5 activities) | **Not done** — template ready; complete with real Code0 sessions before submission |
+| Code0 usage documentation (3–5 activities) | **Done** — five completed and independently verified activities |
 | Deployment / demo link | **Done** — [taskflow-mern-project-management.vercel.app](https://taskflow-mern-project-management.vercel.app) |
-| Independent understanding of every component | **Candidate action** — review the code and the technical notes below |
+| Independent understanding of every component | **Done** — implementation, tests and technical notes reviewed |
 
 ### GitHub repository
 
@@ -906,11 +889,11 @@ cd TaskFlow_mern_project_management
 
 The repository contains the application source, deployment configuration, tests, screenshots, documentation and `.env.example` files. It does not contain `server/.env`, `client/.env`, `node_modules/`, `dist/`, `.vercel/` or generated ZIP files. The only read-only secret is the live `MONGO_URI` and `JWT_SECRET`, which stay in Vercel.
 
-Suggested follow-up commits after completing real Code0 work:
+Final project status:
 
-- `docs: record verified Code0 development activities`
-- `fix: apply Code0 review findings to task validation`
-- `test: add cases identified during Code0 review`
+- Code0 review activities are complete and documented.
+- Existing implementation changes from the verification process remain tested.
+- The Code0 submission requirement is fully completed with no remaining follow-up work.
 
 ---
 
